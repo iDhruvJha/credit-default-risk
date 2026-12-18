@@ -1,0 +1,194 @@
+{
+  "cutoff": 0.09090909090909091,
+  "cost_ratio": 10,
+  "groups": {
+    "gender": {
+      "p_lightgbm": {
+        "by_group": {
+          "female": {
+            "rows": 40561.0,
+            "actual_default_rate": 0.0699,
+            "mean_predicted_risk": 0.0735,
+            "roc_auc": 0.7865,
+            "approved_share": 0.7569,
+            "default_rate_if_approved": 0.0329,
+            "defaulters_rejected": 0.6439,
+            "good_customers_rejected": 0.213
+          },
+          "male": {
+            "rows": 20940.0,
+            "actual_default_rate": 0.1017,
+            "mean_predicted_risk": 0.0936,
+            "roc_auc": 0.7866,
+            "approved_share": 0.6633,
+            "default_rate_if_approved": 0.0432,
+            "defaulters_rejected": 0.7182,
+            "good_customers_rejected": 0.2936
+          }
+        },
+        "gaps": {
+          "approved_share_ratio": 0.8763522890232869,
+          "good_customers_rejected_gap": 0.08053640343187102,
+          "defaulters_rejected_gap": 0.07431295011928096,
+          "roc_auc_gap": 0.00010150166360256563,
+          "worst_calibration_error": 0.008070462567737649
+        }
+      },
+      "p_baseline": {
+        "by_group": {
+          "female": {
+            "rows": 40561.0,
+            "actual_default_rate": 0.0699,
+            "mean_predicted_risk": 0.074,
+            "roc_auc": 0.7416,
+            "approved_share": 0.7372,
+            "default_rate_if_approved": 0.0391,
+            "defaulters_rejected": 0.5874,
+            "good_customers_rejected": 0.2384
+          },
+          "male": {
+            "rows": 20940.0,
+            "actual_default_rate": 0.1017,
+            "mean_predicted_risk": 0.0933,
+            "roc_auc": 0.7504,
+            "approved_share": 0.6362,
+            "default_rate_if_approved": 0.0498,
+            "defaulters_rejected": 0.6881,
+            "good_customers_rejected": 0.327
+          }
+        },
+        "gaps": {
+          "approved_share_ratio": 0.8630745116956635,
+          "good_customers_rejected_gap": 0.08863314504552083,
+          "defaulters_rejected_gap": 0.10066937800976639,
+          "roc_auc_gap": 0.00879134844104601,
+          "worst_calibration_error": 0.008346487944285233
+        }
+      }
+    },
+    "age_band": {
+      "p_lightgbm": {
+        "by_group": {
+          "under 30": {
+            "rows": 8905.0,
+            "actual_default_rate": 0.113,
+            "mean_predicted_risk": 0.1192,
+            "roc_auc": 0.7626,
+            "approved_share": 0.5417,
+            "default_rate_if_approved": 0.0427,
+            "defaulters_rejected": 0.7952,
+            "good_customers_rejected": 0.4154
+          },
+          "30-39": {
+            "rows": 16487.0,
+            "actual_default_rate": 0.0957,
+            "mean_predicted_risk": 0.0916,
+            "roc_auc": 0.7956,
+            "approved_share": 0.6755,
+            "default_rate_if_approved": 0.0391,
+            "defaulters_rejected": 0.7243,
+            "good_customers_rejected": 0.2822
+          },
+          "40-49": {
+            "rows": 15303.0,
+            "actual_default_rate": 0.0758,
+            "mean_predicted_risk": 0.075,
+            "roc_auc": 0.7984,
+            "approved_share": 0.7511,
+            "default_rate_if_approved": 0.0342,
+            "defaulters_rejected": 0.6612,
+            "good_customers_rejected": 0.2151
+          },
+          "50-59": {
+            "rows": 13617.0,
+            "actual_default_rate": 0.0635,
+            "mean_predicted_risk": 0.0644,
+            "roc_auc": 0.7768,
+            "approved_share": 0.797,
+            "default_rate_if_approved": 0.0337,
+            "defaulters_rejected": 0.5764,
+            "good_customers_rejected": 0.1777
+          },
+          "60 and over": {
+            "rows": 7191.0,
+            "actual_default_rate": 0.0496,
+            "mean_predicted_risk": 0.0479,
+            "roc_auc": 0.7441,
+            "approved_share": 0.8733,
+            "default_rate_if_approved": 0.0334,
+            "defaulters_rejected": 0.4118,
+            "good_customers_rejected": 0.1118
+          }
+        },
+        "gaps": {
+          "approved_share_ratio": 0.6203017699209992,
+          "good_customers_rejected_gap": 0.30357506273507245,
+          "defaulters_rejected_gap": 0.38346392234826343,
+          "roc_auc_gap": 0.054262135017050794,
+          "worst_calibration_error": 0.006185675887114661
+        }
+      },
+      "p_baseline": {
+        "by_group": {
+          "under 30": {
+            "rows": 8905.0,
+            "actual_default_rate": 0.113,
+            "mean_predicted_risk": 0.1232,
+            "roc_auc": 0.7274,
+            "approved_share": 0.4783,
+            "default_rate_if_approved": 0.0507,
+            "defaulters_rejected": 0.7853,
+            "good_customers_rejected": 0.4882
+          },
+          "30-39": {
+            "rows": 16487.0,
+            "actual_default_rate": 0.0957,
+            "mean_predicted_risk": 0.0893,
+            "roc_auc": 0.7571,
+            "approved_share": 0.6585,
+            "default_rate_if_approved": 0.0465,
+            "defaulters_rejected": 0.68,
+            "good_customers_rejected": 0.3057
+          },
+          "40-49": {
+            "rows": 15303.0,
+            "actual_default_rate": 0.0758,
+            "mean_predicted_risk": 0.0754,
+            "roc_auc": 0.7481,
+            "approved_share": 0.7269,
+            "default_rate_if_approved": 0.0413,
+            "defaulters_rejected": 0.6043,
+            "good_customers_rejected": 0.2459
+          },
+          "50-59": {
+            "rows": 13617.0,
+            "actual_default_rate": 0.0635,
+            "mean_predicted_risk": 0.0632,
+            "roc_auc": 0.7356,
+            "approved_share": 0.7943,
+            "default_rate_if_approved": 0.0385,
+            "defaulters_rejected": 0.5185,
+            "good_customers_rejected": 0.1845
+          },
+          "60 and over": {
+            "rows": 7191.0,
+            "actual_default_rate": 0.0496,
+            "mean_predicted_risk": 0.0519,
+            "roc_auc": 0.6832,
+            "approved_share": 0.858,
+            "default_rate_if_approved": 0.0386,
+            "defaulters_rejected": 0.3333,
+            "good_customers_rejected": 0.132
+          }
+        },
+        "gaps": {
+          "approved_share_ratio": 0.5574139598881404,
+          "good_customers_rejected_gap": 0.3561759354075226,
+          "defaulters_rejected_gap": 0.4519549370444003,
+          "roc_auc_gap": 0.07382712353431797,
+          "worst_calibration_error": 0.01018487615739437
+        }
+      }
+    }
+  }
+}

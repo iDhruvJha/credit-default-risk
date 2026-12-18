@@ -1,0 +1,9 @@
+{
+  "num_leaves": 12,
+  "min_child_samples": 127,
+  "colsample_bytree": 0.23897293829984448,
+  "subsample": 0.9339382978000177,
+  "reg_alpha": 3.8164028884062957,
+  "reg_lambda": 17.141402551095073,
+  "cat_smooth": 178.95698664753206
+}

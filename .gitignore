@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Kaggle data must not be redistributed, and is too large for git
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+kaggle.json
+.env
+
+# Rebuilt by the scripts. The final model and the app's summary figures are kept,
+# because the deployed app needs them; they contain no applicant records.
+models/*
+!models/lightgbm.txt
+!models/app_defaults.json

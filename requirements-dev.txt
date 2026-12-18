@@ -1,0 +1,8 @@
+-r requirements.txt
+duckdb==2.0.1
+scikit-learn==1.10.0
+shap
+optuna
+matplotlib
+jupyterlab
+pytest

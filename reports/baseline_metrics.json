@@ -1,0 +1,18 @@
+{
+  "No-skill reference": {
+    "roc_auc": 0.5,
+    "pr_auc": 0.08072908198107379
+  },
+  "Logistic regression": {
+    "roc_auc": 0.7471574879186338,
+    "roc_auc_std": 0.0027056842080701287,
+    "pr_auc": 0.22636500062716705,
+    "pr_auc_std": 0.0056177213403578565
+  },
+  "Logistic regression, no age": {
+    "roc_auc": 0.7471390597795595,
+    "roc_auc_std": 0.0026989140544296103,
+    "pr_auc": 0.22637641784614368,
+    "pr_auc_std": 0.005606875424461616
+  }
+}
