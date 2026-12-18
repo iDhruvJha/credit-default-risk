@@ -3,7 +3,7 @@
 Predicts how likely a loan applicant is to have repayment difficulties, and
 explains why, using the Home Credit Default Risk dataset.
 
-**[Try the live app](https://YOUR-APP.streamlit.app)**. It is on a free host, so
+**[Try the live app](https://credit-default-risk-bcretixdp56dmryedgskrj.streamlit.app/)**. It is on a free host, so
 if nobody has visited for a while it may need a minute to wake up.
 
 ![The app: an applicant's details on the left; on the right, the predicted risk, the decision against the approval cutoff, and a chart of the features that raised and lowered the risk](docs/app.png)
@@ -15,10 +15,11 @@ approval cutoff, explanations, a fairness check and an app.
 
 On the held-out test set (61,503 applications, scored once):
 
-| Model | ROC-AUC | PR-AUC | Brier |
-|---|---|---|---|
-| Logistic regression, no age | 0.749 | 0.235 | 0.0683 |
-| **LightGBM, tuned** | **0.790** | **0.293** | **0.0654** |
+
+| Model                       | ROC-AUC   | PR-AUC    | Brier      |
+| ----------------------------- | ----------- | ----------- | ------------ |
+| Logistic regression, no age | 0.749     | 0.235     | 0.0683     |
+| **LightGBM, tuned**         | **0.790** | **0.293** | **0.0654** |
 
 95% bootstrap intervals: ROC-AUC 0.784 to 0.796; lead over the logistic
 regression 0.037 to 0.045. The test score matches cross-validation (0.787), so
@@ -28,13 +29,14 @@ the model was not overfitted to the training split.
 a customer who would have repaid (the data has no profit figures), rejecting is
 cheaper above a predicted risk of 1/11 = 9.1%. On the test set that cutoff:
 
-| | |
-|---|---|
-| Approves | 72.5% of applicants |
-| Default rate among approved | 3.6% (8.1% if everyone is approved) |
-| Defaulters rejected | 67.6% |
-| Good customers rejected | 24.0% |
-| Cost saving vs approving everyone | 40.3% |
+
+|                                   |                                     |
+| ----------------------------------- | ------------------------------------- |
+| Approves                          | 72.5% of applicants                 |
+| Default rate among approved       | 3.6% (8.1% if everyone is approved) |
+| Defaulters rejected               | 67.6%                               |
+| Good customers rejected           | 24.0%                               |
+| Cost saving vs approving everyone | 40.3%                               |
 
 The cutoff relies on calibrated probabilities. They are: in every tenth of
 applicants the predicted and actual default rates differ by under 0.7 points.
@@ -65,16 +67,17 @@ Full tables: `reports/fairness.json`.
 
 Mean of 5-fold cross-validation on the training split (246,008 applications):
 
-| Model | ROC-AUC | PR-AUC |
-|---|---|---|
-| No-skill reference | 0.500 | 0.081 |
-| Logistic regression | 0.747 | 0.226 |
-| Logistic regression, no age | 0.747 | 0.226 |
-| LightGBM, application table | 0.755 | 0.237 |
-| + ratios | 0.763 | 0.246 |
-| + credits from other lenders | 0.771 | 0.258 |
-| **+ Home Credit history** | **0.787** | **0.279** |
-| Check: all features plus age | 0.788 | 0.280 |
+
+| Model                        | ROC-AUC   | PR-AUC    |
+| ------------------------------ | ----------- | ----------- |
+| No-skill reference           | 0.500     | 0.081     |
+| Logistic regression          | 0.747     | 0.226     |
+| Logistic regression, no age  | 0.747     | 0.226     |
+| LightGBM, application table  | 0.755     | 0.237     |
+| + ratios                     | 0.763     | 0.246     |
+| + credits from other lenders | 0.771     | 0.258     |
+| **+ Home Credit history**    | **0.787** | **0.279** |
+| Check: all features plus age | 0.788     | 0.280     |
 
 The logistic regressions use the application table only. The LightGBM models
 leave out age, except in the last row. Gender is not a model input.
